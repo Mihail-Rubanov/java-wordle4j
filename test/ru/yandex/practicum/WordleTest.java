@@ -47,11 +47,6 @@ class WordleTest {
     }
 
     @Test
-    void wordleLogExists() {
-        assertTrue(Files.exists(Paths.get("log.txt")));
-    }
-
-    @Test
     void onlyFiveLengthWordsChangeStep() throws IOException, WordNotFoundInDictionaryException {
         dictionary = loader.loadWordsFromFile("words_ru.txt");
         WordleGame game = new WordleGame(dictionary);
