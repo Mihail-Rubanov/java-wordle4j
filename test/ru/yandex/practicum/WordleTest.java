@@ -7,21 +7,10 @@ import java.nio.file.Files;
 import java.util.*;
 import java.io.*;
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.BeforeAll;
-import org.junit.jupiter.api.BeforeEach;
 
 class WordleTest {
     static WordleDictionaryLoader loader = new WordleDictionaryLoader();
-    static WordleDictionary dictionary;
-
-    @BeforeAll
-    static void BeforeAll() throws IOException {
-    }
-
-    @BeforeEach
-    void BeforeEach() throws IOException {
-
-    }
+    WordleDictionary dictionary;
 
     @Test
     void badDictionaryThrowsIOException() throws IOException {
