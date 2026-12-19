@@ -1,8 +1,6 @@
 package ru.yandex.practicum;
 import java.io.*;
 import java.nio.charset.StandardCharsets;
-import java.util.List;
-import java.util.ArrayList;
 
 /*
 этот класс содержит в себе всю рутину по работе с файлами словарей и с кодировками
